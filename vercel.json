@@ -48,6 +48,11 @@
    "source": "/previa.html",
    "destination": "/v3/",
    "permanent": false
+  },
+  {
+   "source": "/v3/dl/KV-Nautica-Day.psb",
+   "destination": "https://drive.google.com/file/d/1bFEfMqA1MfBLqjRir0vtFob1yNjo8UAE/view?usp=sharing",
+   "permanent": false
   }
  ]
 }
